@@ -1,0 +1,3 @@
+# simula-ao-de-reserva-financeira
+
+https://cdn3.gnarususercontent.com.br/3969-start/3969-imagens/Aula%208/Simula%C3%A7%C3%A3o%20de%20reservas%20financeiras.xlsx
